@@ -4,8 +4,8 @@ from pathlib import Path
 import requests
 
 VEC = "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
-reader = "https://r.jina.ai/http://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
-response = requests.get(reader, headers={"User-Agent": "Mozilla/5.0"}, timeout=45)
+reader = "https://r.jina.ai/https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+response = requests.get(reader, headers={"User-Agent": "Mozilla/5.0", "X-No-Cache": "true", "X-Cache-Tolerance": "0", "Cache-Control": "no-cache"}, timeout=45)
 response.raise_for_status()
 source = response.text
 
@@ -50,7 +50,7 @@ except (FileNotFoundError, json.JSONDecodeError):
 
 latest_totals = {p["party"]: p["votes"] for p in parties}
 previous_totals = {p["party"]: p["votes"] for p in history[-1]["parties"]} if history else None
-if latest_totals != previous_totals:
+if not history or latest_totals != previous_totals or any(snapshot[k] != history[-1].get(k) for k in ("formal", "total", "vec_updated")):
     history.append(snapshot)
     path.write_text(json.dumps(history[-1000:], indent=2) + "\n")
     print(f"Saved new snapshot with {len(parties)} groups.")
