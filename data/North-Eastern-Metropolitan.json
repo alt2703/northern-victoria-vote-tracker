@@ -9631,5 +9631,62 @@
       }
     ],
     "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
+  },
+  {
+    "checked_at": "2026-12-06T02:16:01.800690+00:00",
+    "vec_updated": "Sunday, 6 December 2026 13:15:11",
+    "formal": 302133,
+    "total": 310272,
+    "parties": [
+      {
+        "party": "Legalise Cannabis Victoria",
+        "votes": 7813
+      },
+      {
+        "party": "Victorian Socialists",
+        "votes": 10277
+      },
+      {
+        "party": "Australian Labor Party",
+        "votes": 57868
+      },
+      {
+        "party": "Affordable Housing Now \u2013 Sustainable Australia Party",
+        "votes": 3111
+      },
+      {
+        "party": "Labour DLP",
+        "votes": 2174
+      },
+      {
+        "party": "Family First",
+        "votes": 5504
+      },
+      {
+        "party": "One Nation Victoria",
+        "votes": 44579
+      },
+      {
+        "party": "Liberal",
+        "votes": 120843
+      },
+      {
+        "party": "Libertarian (formerly Liberal Democrats)",
+        "votes": 1483
+      },
+      {
+        "party": "Group J",
+        "votes": 1131
+      },
+      {
+        "party": "The Greens",
+        "votes": 45545
+      },
+      {
+        "party": "Australian Democrats",
+        "votes": 1805
+      }
+    ],
+    "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
   }
 ]
