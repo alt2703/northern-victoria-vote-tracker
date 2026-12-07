@@ -12082,5 +12082,58 @@
       }
     ],
     "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
+  },
+  {
+    "checked_at": "2026-12-07T04:45:47.325195+00:00",
+    "vec_updated": "Monday, 7 December 2026 15:45:06",
+    "formal": 422009,
+    "total": 433804,
+    "parties": [
+      {
+        "party": "Victorian Socialists",
+        "votes": 9423
+      },
+      {
+        "party": "One Nation Victoria",
+        "votes": 128297
+      },
+      {
+        "party": "Liberal / The Nationals",
+        "votes": 151470
+      },
+      {
+        "party": "Legalise Cannabis Victoria",
+        "votes": 10398
+      },
+      {
+        "party": "Labour DLP",
+        "votes": 4725
+      },
+      {
+        "party": "Animal Justice Party",
+        "votes": 7023
+      },
+      {
+        "party": "Australian Labor Party",
+        "votes": 50342
+      },
+      {
+        "party": "Affordable Housing Now \u2013 Sustainable Australia Party",
+        "votes": 3707
+      },
+      {
+        "party": "Shooters, Fishers and Farmers Party Victoria",
+        "votes": 5461
+      },
+      {
+        "party": "Group J",
+        "votes": 3110
+      },
+      {
+        "party": "The Greens",
+        "votes": 48053
+      }
+    ],
+    "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
   }
 ]
