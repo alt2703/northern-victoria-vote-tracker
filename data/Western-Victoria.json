@@ -18076,5 +18076,74 @@
       }
     ],
     "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+  },
+  {
+    "checked_at": "2026-12-08T01:01:04.568238+00:00",
+    "vec_updated": "Tuesday, 8 December 2026 12:00:16",
+    "formal": 458725,
+    "total": 473940,
+    "parties": [
+      {
+        "party": "The Greens",
+        "votes": 69334
+      },
+      {
+        "party": "Affordable Housing Now \u2013 Sustainable Australia Party",
+        "votes": 5974
+      },
+      {
+        "party": "Australian Labor Party",
+        "votes": 74550
+      },
+      {
+        "party": "Legalise Cannabis Victoria",
+        "votes": 12684
+      },
+      {
+        "party": "Australian Democrats",
+        "votes": 2194
+      },
+      {
+        "party": "Liberal / The Nationals",
+        "votes": 146110
+      },
+      {
+        "party": "Victorian Socialists",
+        "votes": 7163
+      },
+      {
+        "party": "Group H",
+        "votes": 3346
+      },
+      {
+        "party": "Libertarian (formerly Liberal Democrats)",
+        "votes": 2411
+      },
+      {
+        "party": "Socialist Alliance",
+        "votes": 1375
+      },
+      {
+        "party": "One Nation Victoria",
+        "votes": 118094
+      },
+      {
+        "party": "Labour DLP",
+        "votes": 2342
+      },
+      {
+        "party": "Shooters, Fishers and Farmers Party Victoria",
+        "votes": 5402
+      },
+      {
+        "party": "Family First",
+        "votes": 7169
+      },
+      {
+        "party": "The Republican",
+        "votes": 343
+      }
+    ],
+    "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
   }
 ]
