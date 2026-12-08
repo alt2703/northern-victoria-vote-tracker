@@ -17155,5 +17155,62 @@
       }
     ],
     "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
+  },
+  {
+    "checked_at": "2026-12-08T22:31:33.920224+00:00",
+    "vec_updated": "Wednesday, 9 December 2026 09:30:15",
+    "formal": 465289,
+    "total": 481256,
+    "parties": [
+      {
+        "party": "Labour DLP",
+        "votes": 14304
+      },
+      {
+        "party": "Legalise Cannabis Victoria",
+        "votes": 14468
+      },
+      {
+        "party": "Liberal",
+        "votes": 136682
+      },
+      {
+        "party": "Victorian Socialists",
+        "votes": 25101
+      },
+      {
+        "party": "Australian Labor Party",
+        "votes": 95454
+      },
+      {
+        "party": "Australian Democrats",
+        "votes": 1714
+      },
+      {
+        "party": "Affordable Housing Now \u2013 Sustainable Australia Party",
+        "votes": 3446
+      },
+      {
+        "party": "Family First",
+        "votes": 11449
+      },
+      {
+        "party": "The Greens",
+        "votes": 58431
+      },
+      {
+        "party": "The Republican",
+        "votes": 1257
+      },
+      {
+        "party": "One Nation Victoria",
+        "votes": 93085
+      },
+      {
+        "party": "The West Party",
+        "votes": 9701
+      }
+    ],
+    "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
   }
 ]
