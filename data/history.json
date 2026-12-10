@@ -21592,5 +21592,66 @@
       }
     ],
     "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+  },
+  {
+    "checked_at": "2026-12-10T04:00:57.046583+00:00",
+    "vec_updated": "Thursday, 10 December 2026 15:00:12",
+    "formal": 502026,
+    "total": 516909,
+    "parties": [
+      {
+        "party": "Citizens Party",
+        "votes": 3079
+      },
+      {
+        "party": "Group B",
+        "votes": 3088
+      },
+      {
+        "party": "Australian Labor Party",
+        "votes": 62717
+      },
+      {
+        "party": "Family First",
+        "votes": 8780
+      },
+      {
+        "party": "Shooters, Fishers and Farmers Party Victoria",
+        "votes": 9831
+      },
+      {
+        "party": "Labour DLP",
+        "votes": 2707
+      },
+      {
+        "party": "Affordable Housing Now \u2013 Sustainable Australia Party",
+        "votes": 5081
+      },
+      {
+        "party": "One Nation Victoria",
+        "votes": 157967
+      },
+      {
+        "party": "Animal Justice Party",
+        "votes": 14503
+      },
+      {
+        "party": "Liberal / The Nationals",
+        "votes": 165483
+      },
+      {
+        "party": "The Greens",
+        "votes": 49817
+      },
+      {
+        "party": "Legalise Cannabis Victoria",
+        "votes": 10202
+      },
+      {
+        "party": "Victorian Socialists",
+        "votes": 8583
+      }
+    ],
+    "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
   }
 ]
