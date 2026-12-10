@@ -18523,5 +18523,62 @@
       }
     ],
     "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
+  },
+  {
+    "checked_at": "2026-12-10T01:01:26.928052+00:00",
+    "vec_updated": "Thursday, 10 December 2026 12:00:14",
+    "formal": 520637,
+    "total": 538831,
+    "parties": [
+      {
+        "party": "One Nation Victoria",
+        "votes": 109411
+      },
+      {
+        "party": "Christian Alliance Party - Reform AU",
+        "votes": 4745
+      },
+      {
+        "party": "Citizens Party",
+        "votes": 2656
+      },
+      {
+        "party": "Australian Labor Party",
+        "votes": 112377
+      },
+      {
+        "party": "Victorian Socialists",
+        "votes": 11125
+      },
+      {
+        "party": "Legalise Cannabis Victoria",
+        "votes": 13691
+      },
+      {
+        "party": "Affordable Housing Now \u2013 Sustainable Australia Party",
+        "votes": 5517
+      },
+      {
+        "party": "The Greens",
+        "votes": 68142
+      },
+      {
+        "party": "Libertarian (formerly Liberal Democrats)",
+        "votes": 6770
+      },
+      {
+        "party": "Australian Democrats",
+        "votes": 2194
+      },
+      {
+        "party": "Liberal",
+        "votes": 178463
+      },
+      {
+        "party": "Labour DLP",
+        "votes": 5266
+      }
+    ],
+    "source": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
   }
 ]
